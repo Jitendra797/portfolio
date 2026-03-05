@@ -21,14 +21,21 @@ const educationData = [
 
 const experiences = [
   {
-    date: "February 2025 - Present",
+    date: "June 2025 - Present",
+    title: "Software Engineer",
+    company: "Aegion Dynamic Solutions",
+    description:
+      "Building web applications using ReactJs, TailwindCSS, Rest APIs, and GraphQL.",
+  },
+  {
+    date: "February 2025 - August 2025",
     title: "SDE Intern",
     company: "Aegion Dynamic Solutions",
     description:
-      "Building web applications using NextJs, Supabase, TailwindCSS",
+      "Building web applications using NextJs, TailwindCSS, Rest APIs, and GraphQL.",
   },
   {
-    date: "July 2024 - March 2025",
+    date: "July 2024 - February 2025",
     title: "SDE Intern",
     company: "Facttwin",
     description:
