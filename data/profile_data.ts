@@ -1,9 +1,10 @@
 const educationData = [
   {
     school: "Raghu Engineering College, Visakhapatnam",
-    period: "2021-2025",
-    degree: "Computer Science Engineering BTech",
-    grade: "CGPA: 9.2",
+    period: "Nov 2021 - Apr 2025",
+    degree:
+      "B.Tech CSM — Core Team Member and Android Technical Lead at GDSC, leading technical initiatives and mentoring students.",
+    grade: "CGPA: 9.22/10",
   },
   {
     school: "Sri Chaitanya Boys Jr. College, Nidamanuru",
@@ -21,61 +22,74 @@ const educationData = [
 
 const experiences = [
   {
-    date: "June 2025 - Present",
-    title: "Software Engineer",
+    date: "August 2025 - Present",
+    title: "Software Development Engineer",
     company: "Aegion Dynamic Solutions",
     description:
-      "Building web applications using ReactJs, TailwindCSS, Rest APIs, and GraphQL.",
+      "Led the development and deployment of 4 production-grade projects using the Nimbus framework, delivering scalable, secure, and reliable customer-facing applications. Improved development workflows by designing scalable architectures, optimizing APIs, and supporting cloud deployments. Technologies: React, Next.js, Node.js, TypeScript, PostgreSQL, AWS, GraphQL, Docker.",
   },
   {
     date: "February 2025 - August 2025",
-    title: "SDE Intern",
+    title: "Frontend Developer Intern",
     company: "Aegion Dynamic Solutions",
     description:
-      "Building web applications using NextJs, TailwindCSS, Rest APIs, and GraphQL.",
+      "Resolved bugs and delivered feature enhancements across 4+ Nimbus-based applications, improving application stability. Developed 20+ reusable Nimbus ShadCN components with backend API integration, improving development efficiency. Technologies: React, Shadcn UI, Tailwind CSS.",
   },
   {
     date: "July 2024 - February 2025",
     title: "SDE Intern",
     company: "Facttwin",
     description:
-      "Developing web applications using Angular, NestJS, and Django frameworks. Successfully designed and implemented Todo App and Spotify Clone.",
+      "Contributed to 2 web apps under the mentorship of senior engineers. Developed application features and integrated APIs, gaining hands-on experience in Agile development. Technologies: Angular, NestJS, Django, MongoDB, SQL, Git, GitHub.",
   },
 ];
 
 const skillCategories = [
   {
-    title: "Frontend",
+    title: "Programming Languages",
+    skills: ["Python", "C", "Java", "JavaScript", "TypeScript", "Dart", "SQL"],
+  },
+  {
+    title: "Frameworks & Libraries",
     skills: [
       "React",
-      "Next.js",
       "Angular",
-      "TypeScript",
-      "JavaScript",
-      "HTML5",
-      "CSS3",
-      "Tailwind CSS",
+      "Next.js",
+      "Node.js",
+      "NestJS",
+      "Flutter",
+      "FastAPI",
     ],
   },
   {
-    title: "Backend",
-    skills: ["Node.js", "Nest.js", "Django", "GraphQL", "RESTful APIs"],
+    title: "Tools & Platforms",
+    skills: [
+      "AWS (Amplify, Cognito, Lambda, S3, EC2)",
+      "Terraform",
+      "Docker",
+      "Git",
+      "GitHub",
+      "GitHub Actions",
+      "CI/CD",
+      "Postman",
+      "Linux",
+      "VS Code",
+      "Android Studio",
+    ],
   },
   {
     title: "Databases",
-    skills: ["MongoDB", "MySQL", "Firebase", "supabase", "PostgreSQL"],
+    skills: ["PostgreSQL", "MongoDB", "Supabase", "Firebase"],
   },
   {
-    title: "Mobile",
-    skills: ["Flutter", "Android (Kotlin)"],
-  },
-  {
-    title: "Tools & Methodologies",
-    skills: ["VsCode", "Android Studio", "Git", "GitHub", "Figma"],
-  },
-  {
-    title: "Programming Languages",
-    skills: ["C", "C++", "Java", "Python", "JavaScript", "Dart"],
+    title: "Soft Skills",
+    skills: [
+      "Problem Solving",
+      "System Design",
+      "Leadership",
+      "Teamwork",
+      "Collaboration",
+    ],
   },
 ];
 

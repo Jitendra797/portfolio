@@ -3,22 +3,27 @@ import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
 const skills: { title: string; skills: string[] }[] = [
   {
     title: "Frontend Development",
-    skills: ["React", "Next.js", "Angular", "TypeScript", "Tailwind"],
+    skills: ["React", "Next.js", "Angular", "TypeScript", "Tailwind CSS"],
   },
   {
     title: "Mobile Development",
-    skills: ["Flutter", "Dart", "Firebase", "REST APIs"],
+    skills: ["Flutter", "Dart", "Firebase"],
   },
   {
     title: "Backend Development",
-    skills: ["Node.js", "Express", "MongoDB", "PostgreSQL"],
+    skills: ["Node.js", "NestJS", "GraphQL", "REST APIs", "PostgreSQL", "MongoDB"],
+  },
+  {
+    title: "Cloud & DevOps",
+    skills: ["AWS", "Terraform", "Docker", "GitHub Actions", "CI/CD"],
   },
 ];
 
 const achievements: { title: string; description: string }[] = [
   {
     title: "Google Developer Student Clubs",
-    description: "Core Team Member at Raghu Engineering College (2023-2024)",
+    description:
+      "Core Team Member and Android Technical Lead at Raghu Engineering College (2023-2024), leading technical initiatives and mentoring students",
   },
   {
     title: "HackOverFlow 2.0",

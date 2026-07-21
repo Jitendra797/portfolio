@@ -54,7 +54,9 @@ export function ProfileHeader() {
             <h1 className="text-3xl sm:text-4xl font-bold tracking-tight bg-gradient-to-r from-primary to-primary/70 bg-clip-text text-transparent">
               Jitendra Maddi
             </h1>
-            <p className="text-xl text-muted-foreground">Software Developer</p>
+            <p className="text-xl text-muted-foreground">
+              Software Development Engineer
+            </p>
             <div className="flex items-center gap-2 text-muted-foreground">
               <MapPin className="h-4 w-4" />
               <span>Visakhapatnam, India</span>
@@ -63,13 +65,23 @@ export function ProfileHeader() {
 
           <div className="prose prose-sm dark:prose-invert">
             <p>
-              Passionate software developer with expertise in full-stack
-              development and mobile app development. Currently building
-              innovative solutions at Aegion Dynamic Solutions.
+              Software Engineer with 2 years of experience in designing,
+              developing, and deploying scalable full-stack web applications.
+              Proficient in TypeScript, React, Next.js, Node.js, PostgreSQL,
+              and AWS cloud services. Skilled in building secure,
+              production-ready applications, implementing REST and GraphQL
+              APIs, authentication systems, and CI/CD pipelines. Currently
+              building innovative solutions at Aegion Dynamic Solutions.
             </p>
           </div>
 
           <div className="flex flex-wrap gap-2">
+            <Badge
+              variant="default"
+              className="bg-primary/10 text-primary hover:bg-primary/20"
+            >
+              Full-Stack Developer
+            </Badge>
             <Badge
               variant="default"
               className="bg-primary/10 text-primary hover:bg-primary/20"
@@ -80,7 +92,7 @@ export function ProfileHeader() {
               variant="default"
               className="bg-primary/10 text-primary hover:bg-primary/20"
             >
-              Web Developer
+              Cloud & DevOps
             </Badge>
           </div>
         </div>
