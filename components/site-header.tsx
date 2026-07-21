@@ -2,7 +2,6 @@
 
 import * as React from "react";
 import Link from "next/link";
-import { usePathname } from "next/navigation";
 import { Menu } from "lucide-react";
 
 import { Button } from "@/components/ui/button";
@@ -11,16 +10,36 @@ import { cn } from "@/lib/utils";
 import { ModeToggle } from "@/components/mode-toggle";
 
 const navigation = [
-  { name: "Home", href: "/" },
-  { name: "Profile", href: "/profile" },
-  { name: "Projects", href: "/projects" },
-  { name: "Stories", href: "/stories" },
-  { name: "Certificates", href: "/certificates" },
+  { name: "Home", href: "#home", id: "home" },
+  { name: "Profile", href: "#profile", id: "profile" },
+  { name: "Projects", href: "#projects", id: "projects" },
+  { name: "Stories", href: "#stories", id: "stories" },
+  { name: "Certificates", href: "#certificates", id: "certificates" },
 ];
 
 export function SiteHeader() {
-  const pathname = usePathname();
   const [isOpen, setIsOpen] = React.useState(false);
+  const [activeSection, setActiveSection] = React.useState("home");
+
+  React.useEffect(() => {
+    const sections = navigation
+      .map((item) => document.getElementById(item.id))
+      .filter((el): el is HTMLElement => el !== null);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        for (const entry of entries) {
+          if (entry.isIntersecting) {
+            setActiveSection(entry.target.id);
+          }
+        }
+      },
+      { rootMargin: "-20% 0px -70% 0px" }
+    );
+
+    sections.forEach((section) => observer.observe(section));
+    return () => observer.disconnect();
+  }, []);
 
   return (
     <header className="sticky top-0 z-50 w-full border-b bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
@@ -32,7 +51,7 @@ export function SiteHeader() {
               href={item.href}
               className={cn(
                 "text-sm font-medium transition-colors hover:text-primary",
-                pathname === item.href
+                activeSection === item.id
                   ? "text-foreground font-bold"
                   : "text-muted-foreground"
               )}
@@ -57,7 +76,7 @@ export function SiteHeader() {
                   onClick={() => setIsOpen(false)}
                   className={cn(
                     "text-sm font-medium transition-colors hover:text-primary",
-                    pathname === item.href
+                    activeSection === item.id
                       ? "text-foreground font-bold"
                       : "text-muted-foreground"
                   )}
