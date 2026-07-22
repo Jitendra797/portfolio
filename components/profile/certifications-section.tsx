@@ -6,8 +6,6 @@ import {
   CarouselNext,
   CarouselPrevious,
 } from "@/components/ui/carousel";
-import { Button } from "@/components/ui/button";
-import { FileText } from "lucide-react";
 import { certificates } from "@/data/profile_data";
 
 export function CertificationsSection() {
@@ -43,19 +41,6 @@ export function CertificationsSection() {
           <CarouselPrevious className="left-2" />
           <CarouselNext className="right-2" />
         </Carousel>
-        <div className="flex justify-center mt-6">
-          <Button variant="outline" className="flex items-center gap-2" asChild>
-            <a
-              href="/my_resume.pdf"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="flex items-center gap-2"
-            >
-              <FileText className="h-4 w-4" />
-              View as PDF
-            </a>
-          </Button>
-        </div>
       </CardContent>
     </Card>
   );

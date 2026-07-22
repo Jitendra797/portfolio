@@ -9,7 +9,13 @@ export function HeroSection() {
       </p>
       <div className="flex gap-4 justify-center">
         <Button variant="outline" asChild>
-          <a href="#profile">View Profile</a>
+          <a
+            href="/my_resume.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            View Resume
+          </a>
         </Button>
         <Button asChild>
           <a href="#projects">See My Work</a>
