@@ -1,24 +1,5 @@
 import { Github, Instagram, Linkedin, Mail, Twitter } from "lucide-react";
 
-const skills: { title: string; skills: string[] }[] = [
-  {
-    title: "Frontend Development",
-    skills: ["React", "Next.js", "Angular", "TypeScript", "Tailwind CSS"],
-  },
-  {
-    title: "Mobile Development",
-    skills: ["Flutter", "Dart", "Firebase"],
-  },
-  {
-    title: "Backend Development",
-    skills: ["Node.js", "NestJS", "GraphQL", "REST APIs", "PostgreSQL", "MongoDB"],
-  },
-  {
-    title: "Cloud & DevOps",
-    skills: ["AWS", "Terraform", "Docker", "GitHub Actions", "CI/CD"],
-  },
-];
-
 const achievements: { title: string; description: string }[] = [
   {
     title: "Google Developer Student Clubs",
@@ -75,4 +56,4 @@ const socialLinks: {
   },
 ];
 
-export { skills, achievements, socialLinks };
+export { achievements, socialLinks };
