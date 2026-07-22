@@ -10,8 +10,8 @@ import { achievements } from "@/data/home_data";
 
 export function AchievementsSection() {
   return (
-    <section className="space-y-6">
-      <h2 className="text-3xl font-bold mb-8 text-center">Achievements</h2>
+    <div className="space-y-6">
+      <h2 className="text-3xl font-bold">Achievements</h2>
       <Carousel opts={{ align: "start", loop: true }} className="w-full">
         <CarouselContent>
           {achievements.map((achievement, index) => (
@@ -34,6 +34,6 @@ export function AchievementsSection() {
           <CarouselNext className="relative right-0 translate-x-0 hover:bg-primary/20" />
         </div>
       </Carousel>
-    </section>
+    </div>
   );
 }

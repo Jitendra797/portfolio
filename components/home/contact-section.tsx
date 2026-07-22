@@ -3,8 +3,8 @@ import { socialLinks } from "@/data/home_data";
 
 export function ContactSection() {
   return (
-    <section className="text-center space-y-6">
-      <h2 className="text-3xl font-bold">Let's Connect</h2>
+    <div className="text-center space-y-6">
+      <h2 className="text-3xl font-bold">Contact Me</h2>
       <p className="text-muted-foreground">
         Feel free to reach out for collaborations or just a friendly hello
       </p>
@@ -32,6 +32,6 @@ export function ContactSection() {
           );
         })}
       </div>
-    </section>
+    </div>
   );
 }

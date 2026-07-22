@@ -1,4 +1,8 @@
+"use client";
+
+import { useState } from "react";
 import { ProjectCard } from "@/components/project-card";
+import { Button } from "@/components/ui/button";
 
 const projects = [
   {
@@ -57,20 +61,36 @@ const projects = [
   },
 ];
 
+const INITIAL_COUNT = 6;
+
 export function ProjectsSection() {
+  const [showAll, setShowAll] = useState(false);
+  const visibleProjects = showAll
+    ? projects
+    : projects.slice(0, INITIAL_COUNT);
+  const hasMore = projects.length > INITIAL_COUNT;
+
   return (
-    <div className="space-y-8">
+    <div className="space-y-6">
       <div className="bg-muted/50 rounded-lg p-4 text-center text-muted-foreground">
         Images and live demos will be added shortly
       </div>
 
-      <h2 className="text-4xl font-bold">My Projects</h2>
+      <h2 className="text-3xl font-bold">Projects</h2>
 
       <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
-        {projects.map((project, index) => (
+        {visibleProjects.map((project, index) => (
           <ProjectCard key={index} {...project} liveUrl={undefined} />
         ))}
       </div>
+
+      {hasMore && (
+        <div className="flex justify-center">
+          <Button variant="outline" onClick={() => setShowAll((prev) => !prev)}>
+            {showAll ? "View Less" : "View More"}
+          </Button>
+        </div>
+      )}
     </div>
   );
 }
