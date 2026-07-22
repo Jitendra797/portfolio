@@ -56,4 +56,44 @@ const socialLinks: {
   },
 ];
 
-export { achievements, socialLinks };
+const heroTechIcons: { name: string; icon: string }[] = [
+  { name: "Angular", icon: "/svg-icons/angular.svg" },
+  { name: "AWS", icon: "/svg-icons/aws.svg" },
+  { name: "Bash", icon: "/svg-icons/Bash.svg" },
+  { name: "C", icon: "/svg-icons/C.svg" },
+  { name: "CSS3", icon: "/svg-icons/CSS3.svg" },
+  { name: "Dart", icon: "/svg-icons/Dart.svg" },
+  { name: "Django", icon: "/svg-icons/Django.svg" },
+  { name: "Docker", icon: "/svg-icons/docker.svg" },
+  { name: "FastAPI", icon: "/svg-icons/FastAPI.svg" },
+  { name: "Figma", icon: "/svg-icons/Figma.svg" },
+  { name: "Firebase", icon: "/svg-icons/Firebase.svg" },
+  { name: "Flutter", icon: "/svg-icons/flutter.svg" },
+  { name: "Git", icon: "/svg-icons/git.svg" },
+  { name: "GitHub", icon: "/svg-icons/GitHub.svg" },
+  { name: "GitHub Actions", icon: "/svg-icons/GitHub%20Actions.svg" },
+  { name: "Google Cloud", icon: "/svg-icons/Google%20Cloud.svg" },
+  { name: "GraphQL", icon: "/svg-icons/GraphQL.svg" },
+  { name: "Terraform", icon: "/svg-icons/HashiCorp%20Terraform.svg" },
+  { name: "HTML5", icon: "/svg-icons/HTML5.svg" },
+  { name: "Java", icon: "/svg-icons/Java.svg" },
+  { name: "JavaScript", icon: "/svg-icons/JavaScript.svg" },
+  { name: "Linux", icon: "/svg-icons/Linux.svg" },
+  { name: "MongoDB", icon: "/svg-icons/MongoDB.svg" },
+  { name: "MySQL", icon: "/svg-icons/MySQL.svg" },
+  { name: "NestJS", icon: "/svg-icons/Nest.js.svg" },
+  { name: "Next.js", icon: "/svg-icons/nextjs.svg" },
+  { name: "Node.js", icon: "/svg-icons/Node.js.svg" },
+  { name: "PostgreSQL", icon: "/svg-icons/PostgresSQL.svg" },
+  { name: "Postman", icon: "/svg-icons/Postman.svg" },
+  { name: "Python", icon: "/svg-icons/Python.svg" },
+  { name: "React", icon: "/svg-icons/react.svg" },
+  { name: "Tailwind CSS", icon: "/svg-icons/Tailwind%20CSS.svg" },
+  { name: "TypeScript", icon: "/svg-icons/typescript.svg" },
+  {
+    name: "VS Code",
+    icon: "/svg-icons/Visual%20Studio%20Code%20(VS%20Code).svg",
+  },
+];
+
+export { achievements, socialLinks, heroTechIcons };

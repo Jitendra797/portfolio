@@ -83,11 +83,26 @@ const config: Config = {
   				to: {
   					height: '0'
   				}
-  			}
+  			},
+  			float: {
+  				'0%, 100%': { transform: 'translateY(0px)' },
+  				'50%': { transform: 'translateY(-8px)' },
+  			},
+  			'caret-blink': {
+  				'0%, 100%': { opacity: '1' },
+  				'50%': { opacity: '0' },
+  			},
+  			'fade-in-up': {
+  				from: { opacity: '0', transform: 'translateY(12px)' },
+  				to: { opacity: '1', transform: 'translateY(0)' },
+  			},
   		},
   		animation: {
   			'accordion-down': 'accordion-down 0.2s ease-out',
-  			'accordion-up': 'accordion-up 0.2s ease-out'
+  			'accordion-up': 'accordion-up 0.2s ease-out',
+  			float: 'float 4s ease-in-out infinite',
+  			'caret-blink': 'caret-blink 1s step-end infinite',
+  			'fade-in-up': 'fade-in-up 0.6s ease-out both',
   		}
   	}
   },
