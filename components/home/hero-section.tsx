@@ -10,7 +10,7 @@ export function HeroSection() {
       <div className="flex gap-4 justify-center">
         <Button variant="outline" asChild>
           <a
-            href="/my_resume.pdf"
+            href="/Jitendra.pdf"
             target="_blank"
             rel="noopener noreferrer"
           >
