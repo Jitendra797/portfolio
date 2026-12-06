@@ -86,7 +86,7 @@ export function SiteNav() {
         </DropdownMenuTrigger>
         <DropdownMenuContent align="end" className="w-40">
           {navLinks.map((link) => (
-            <DropdownMenuItem key={link.href} asChild className="py-3">
+            <DropdownMenuItem key={link.href} asChild className="min-h-11 py-3">
               <a
                 href={link.href}
                 aria-current={isActive(link.href) ? "true" : undefined}
