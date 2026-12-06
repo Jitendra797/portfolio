@@ -2,9 +2,8 @@
 // timeline, so About focuses on how Jitendra works.
 const about = {
   name: "Jitendra Maddi",
-  // 480px square web copy (76 KB). The 3.1 MB original, public/profile_pic.jpg,
-  // is still in git history.
-  photo: "/profile-photo.jpg",
+  // 480x600 web copy (50 KB) of public/portfolio_pic.png, keeping its 4:5 shape.
+  photo: "/portfolio-photo.jpg",
   summary: [
     "I enjoy owning features end to end: designing REST and GraphQL APIs, building secure authentication, crafting the interface and shipping it through CI/CD pipelines.",
     "I care about software that stays reliable and easy to maintain, which is why I lean on reusable components and a clean, modular architecture. Outside my day job, I build cross-platform mobile apps with Flutter.",

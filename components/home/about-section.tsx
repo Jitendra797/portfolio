@@ -5,16 +5,18 @@ import { about } from "@/data/profile_data";
 export function AboutSection() {
   return (
     <Section id="about" index="01" label="About" title="About me">
-      <div className="grid items-start gap-6 sm:grid-cols-[160px_minmax(0,1fr)] sm:gap-8">
-        {/* Phones: small photo beside the name. Larger screens: photo column. */}
+      <div className="grid items-start gap-6 sm:grid-cols-[160px_minmax(0,1fr)] sm:gap-8 lg:grid-cols-[200px_minmax(0,1fr)]">
+        {/* Phones: small square photo beside the name. Larger screens: a 4:5
+            portrait column (the photo's own shape, so nothing is cropped). */}
         <div className="flex items-center gap-4 sm:block">
-          <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-border sm:h-40 sm:w-40">
+          <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-2xl border border-border sm:h-[200px] sm:w-40 lg:h-[250px] lg:w-[200px]">
             <Image
               src={about.photo}
               alt={about.name}
               fill
-              sizes="(min-width: 640px) 160px, 80px"
-              className="object-cover"
+              sizes="(min-width: 1024px) 200px, (min-width: 640px) 160px, 80px"
+              // In the square phone crop, keep some space above the hair.
+              className="object-cover object-[center_40%]"
             />
           </div>
           <p className="text-lg font-semibold sm:hidden">{about.name}</p>
