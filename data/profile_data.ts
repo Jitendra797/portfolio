@@ -1,124 +1,103 @@
-const educationData = [
-  {
-    school: "Raghu Engineering College, Visakhapatnam",
-    period: "Nov 2021 - Apr 2025",
-    degree:
-      "B.Tech CSM — Core Team Member and Android Technical Lead at GDSC, leading technical initiatives and mentoring students.",
-    grade: "CGPA: 9.22/10",
-  },
-  {
-    school: "Sri Chaitanya Boys Jr. College, Nidamanuru",
-    period: "2019-2021",
-    degree: "MPC Intermediate",
-    grade: "Percentage: 96%",
-  },
-  {
-    school: "Vidya Bharathi EM School, Nagayalanka",
-    period: "2018-2019",
-    degree: "SSC (10th Standard)",
-    grade: "GPA: 10.0",
-  },
-];
+// The hero already states the role and core stack, and Experience covers the
+// timeline, so About focuses on how Jitendra works.
+const about = {
+  name: "Jitendra Maddi",
+  // 480px web copy of profile_pic.jpg (76 KB instead of 3.1 MB).
+  photo: "/profile-photo.jpg",
+  summary: [
+    "I enjoy owning features end to end: designing REST and GraphQL APIs, building secure authentication, crafting the interface and shipping it through CI/CD pipelines.",
+    "I care about software that stays reliable and easy to maintain, which is why I lean on reusable components and a clean, modular architecture. Outside my day job, I build cross-platform mobile apps with Flutter.",
+  ],
+  // Kept short so all three fit in one row on phones.
+  facts: [
+    { label: "Experience", value: "2 years" },
+    { label: "Apps shipped", value: "4" },
+    { label: "Based in", value: "Vizag" },
+  ],
+};
 
-const experiences = [
+type Role = {
+  title: string;
+  period: string;
+  points: string[];
+  stack: string[];
+};
+
+type Company = {
+  company: string;
+  location: string;
+  roles: Role[];
+};
+
+const experience: Company[] = [
   {
-    date: "August 2025 - Present",
-    title: "Software Development Engineer",
     company: "Aegion Dynamic Solutions",
-    description:
-      "Led the development and deployment of 4 production-grade projects using the Nimbus framework, delivering scalable, secure, and reliable customer-facing applications. Improved development workflows by designing scalable architectures, optimizing APIs, and supporting cloud deployments. Technologies: React, Next.js, Node.js, TypeScript, PostgreSQL, AWS, GraphQL, Docker.",
+    location: "Remote",
+    roles: [
+      {
+        title: "Software Development Engineer",
+        period: "Aug 2025 – Present",
+        points: [
+          "Led the development and deployment of 4 production-grade projects on the Nimbus framework, delivering scalable, secure customer-facing applications.",
+          "Improved development workflows by designing scalable architectures, optimizing APIs and supporting cloud deployments.",
+        ],
+        stack: [
+          "React",
+          "Next.js",
+          "Node.js",
+          "TypeScript",
+          "PostgreSQL",
+          "AWS",
+          "GraphQL",
+          "Docker",
+        ],
+      },
+      {
+        title: "Frontend Developer Intern",
+        period: "Feb 2025 – Aug 2025",
+        points: [
+          "Resolved bugs and shipped feature enhancements across 4+ Nimbus-based applications, improving stability.",
+          "Built 20+ reusable Nimbus shadcn/ui components with backend API integration.",
+        ],
+        stack: ["React", "shadcn/ui", "Tailwind CSS"],
+      },
+    ],
   },
   {
-    date: "February 2025 - August 2025",
-    title: "Frontend Developer Intern",
-    company: "Aegion Dynamic Solutions",
-    description:
-      "Resolved bugs and delivered feature enhancements across 4+ Nimbus-based applications, improving application stability. Developed 20+ reusable Nimbus ShadCN components with backend API integration, improving development efficiency. Technologies: React, Shadcn UI, Tailwind CSS.",
-  },
-  {
-    date: "July 2024 - February 2025",
-    title: "SDE Intern",
     company: "Facttwin",
-    description:
-      "Contributed to 2 web apps under the mentorship of senior engineers. Developed application features and integrated APIs, gaining hands-on experience in Agile development. Technologies: Angular, NestJS, Django, MongoDB, SQL, Git, GitHub.",
-  },
-];
-
-const skillCategories = [
-  {
-    title: "Programming Languages",
-    skills: ["Python", "C", "Java", "JavaScript", "TypeScript", "Dart", "SQL"],
-  },
-  {
-    title: "Frameworks & Libraries",
-    skills: [
-      "React",
-      "Angular",
-      "Next.js",
-      "Node.js",
-      "NestJS",
-      "Flutter",
-      "FastAPI",
-    ],
-  },
-  {
-    title: "Tools & Platforms",
-    skills: [
-      "AWS (Amplify, Cognito, Lambda, S3, EC2)",
-      "Terraform",
-      "Docker",
-      "Git",
-      "GitHub",
-      "GitHub Actions",
-      "CI/CD",
-      "Postman",
-      "Linux",
-      "VS Code",
-      "Android Studio",
-    ],
-  },
-  {
-    title: "Databases",
-    skills: ["PostgreSQL", "MongoDB", "Supabase", "Firebase"],
-  },
-  {
-    title: "Soft Skills",
-    skills: [
-      "Problem Solving",
-      "System Design",
-      "Leadership",
-      "Teamwork",
-      "Collaboration",
+    location: "On-site · Visakhapatnam",
+    roles: [
+      {
+        title: "SDE Intern",
+        period: "Jul 2024 – Feb 2025",
+        points: [
+          "Contributed to 2 web apps under the mentorship of senior engineers.",
+          "Developed application features and integrated APIs in an Agile team.",
+        ],
+        stack: ["React", "NestJS", "MongoDB", "SQL", "Git", "GitHub"],
+      },
     ],
   },
 ];
 
-const certificates = [
+const education = {
+  degree: "B.Tech CSM",
+  school: "Raghu Engineering College, Visakhapatnam",
+  period: "Nov 2021 – Apr 2025",
+  grade: "CGPA 9.22 / 10",
+};
+
+const highlights: { title: string; detail: string }[] = [
   {
-    title: "Introduction To Programming In C",
-    issuer: "NPTEL",
-    date: "2023",
+    title: "GDSC Android Technical Lead",
+    detail:
+      "Core team member at Google Developer Student Clubs (2023–24), leading technical initiatives and mentoring students.",
   },
   {
-    title: "Design and Analysis of Algorithms",
-    issuer: "NPTEL",
-    date: "2023",
-  },
-  {
-    title: "Data Base Management System",
-    issuer: "NPTEL",
-    date: "2024",
-  },
-  {
-    title: "Google Cloud Computing Foundations",
-    issuer: "NPTEL",
-    date: "2024",
-  },
-  {
-    title: "Angular",
-    issuer: "Sololearn",
-    date: "2024",
+    title: "HackOverFlow 2.0 · Top 10",
+    detail: "National-level app development hackathon at PHOC College.",
   },
 ];
 
-export { educationData, experiences, skillCategories, certificates };
+export { about, experience, education, highlights };
+export type { Company, Role };
