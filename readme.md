@@ -11,10 +11,27 @@ A modern portfolio website built with Next.js, TypeScript, and Tailwind CSS, fea
 
 ## 📚 Sections
 
-- Profile/About Me
+- About
 - Experience
 - Projects
-- Skills
-- Certificates
+- Stack
+- Education and highlights
+- Contact
 
 ## 🏃‍♂️ Getting Started
+
+```bash
+npm install
+npm run dev
+```
+
+Then open http://localhost:3000.
+
+## ✏️ Editing Content
+
+All text lives in `data/`, so content changes don't touch the layout:
+
+- `data/profile_data.ts`: about, experience, education and highlights
+- `data/projects_data.ts`: featured and other projects
+- `data/stack_data.ts`: skills and their icons
+- `data/home_data.ts`: site URL, email, social and nav links
