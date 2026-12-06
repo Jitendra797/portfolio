@@ -2,7 +2,8 @@
 // timeline, so About focuses on how Jitendra works.
 const about = {
   name: "Jitendra Maddi",
-  // 480px web copy of profile_pic.jpg (76 KB instead of 3.1 MB).
+  // 480px square web copy (76 KB). The 3.1 MB original, public/profile_pic.jpg,
+  // is still in git history.
   photo: "/profile-photo.jpg",
   summary: [
     "I enjoy owning features end to end: designing REST and GraphQL APIs, building secure authentication, crafting the interface and shipping it through CI/CD pipelines.",
